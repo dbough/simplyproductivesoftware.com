@@ -707,3 +707,12 @@ button:focus {
         transform: translateY(0);
     }
 }
+.legal-links {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.legal-links a {
+    color: inherit;
+}
